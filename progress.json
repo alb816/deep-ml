@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-26T01:03:50.661Z",
+  "generated_at": "2026-12-19T16:57:16.932Z",
   "items": {
     "problem:127": {
       "kind": "problem",
@@ -468,6 +468,19 @@
       "last_pushed_at": "2026-11-26T01:03:49.864Z",
       "language": "python",
       "lines": 91
+    },
+    "problem:212": {
+      "kind": "problem",
+      "id": "212",
+      "title": "Confidence Interval for Population Mean",
+      "difficulty": "medium",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/212",
+      "path": "problems/0212-confidence-interval-for-population-mean",
+      "first_solved_at": "2026-12-19T16:57:15.544Z",
+      "last_pushed_at": "2026-12-19T16:57:15.544Z",
+      "language": "python",
+      "lines": 64
     }
   }
 }
